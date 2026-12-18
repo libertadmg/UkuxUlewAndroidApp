@@ -1,0 +1,135 @@
+[
+  {
+    "id": "agni",
+    "termino": "Agni",
+    "letra": "A",
+    "categoria": "Fisiología tradicional",
+    "definicion": "Literalmente «fuego». En Ayurveda designa la capacidad biológica de digerir, transformar y asimilar tanto los alimentos como las impresiones sensoriales. Observar cómo te sientes tras comer es la forma más práctica de conocer tu Agni hoy."
+  },
+  {
+    "id": "ama",
+    "termino": "Ama",
+    "letra": "A",
+    "categoria": "Observación cotidiana",
+    "definicion": "Residuo metabólico asociado a una digestión incompleta. Suele percibirse como pesadez tras comer, embotamiento matutino o lengua cargada; se acompaña con comidas más simples, tibias y pausas digestivas sin extremos."
+  },
+  {
+    "id": "anupana",
+    "termino": "Anupana",
+    "letra": "A",
+    "categoria": "Boticario",
+    "definicion": "Vehículo o medio con el que se toma una planta o especia (como agua tibia, ghee o miel en tibio) para facilitar su asimilación y suavizar su efecto."
+  },
+  {
+    "id": "ccf",
+    "termino": "Infusión CCF",
+    "letra": "C",
+    "categoria": "Preparaciones",
+    "definicion": "Mezcla clásica a partes iguales de semillas de comino, cilantro e hinojo. Acompaña la hidratación diaria con suavidad, sin sobrecalentar ni enfriar en exceso."
+  },
+  {
+    "id": "decoccion",
+    "termino": "Decocción (Kwatha)",
+    "letra": "D",
+    "categoria": "Preparaciones",
+    "definicion": "Método de extracción para partes firmes de la planta —raíces, rizomas, cortezas o semillas duras— que consiste en hervir suavemente a fuego bajo entre 5 y 10 minutos."
+  },
+  {
+    "id": "dinacharya",
+    "termino": "Dinacharya",
+    "letra": "D",
+    "categoria": "Ritmos",
+    "definicion": "Ritmo cotidiano en armonía con el ciclo solar. Más que una lista rígida de tareas, propone anclas suaves: luz natural al despertar, comida principal cerca del mediodía y descenso tranquilo al anochecer."
+  },
+  {
+    "id": "dosha",
+    "termino": "Dosha (Cualidades dinámicas)",
+    "letra": "D",
+    "categoria": "Principios",
+    "definicion": "Principios funcionales (Vata, Pitta, Kapha) que describen tendencias de movimiento, transformación y estructura. En Ukux Ulew los leemos como estados cambiantes del momento, nunca como etiquetas fijas que definan quién eres."
+  },
+  {
+    "id": "ghee_termino",
+    "termino": "Ghee",
+    "letra": "G",
+    "categoria": "Nutrición",
+    "definicion": "Mantequilla clarificada lentamente hasta evaporar el agua y separar los sólidos lácteos. Muy estable al calor moderado y tradicionalmente valorada para saltear especias."
+  },
+  {
+    "id": "infusion",
+    "termino": "Infusión (Phanta)",
+    "letra": "I",
+    "categoria": "Preparaciones",
+    "definicion": "Método delicado para hojas, flores y semillas aromáticas: se vierte agua caliente sobre la planta y se tapa durante 4 a 6 minutos para conservar sus aceites volátiles sin hervirla."
+  },
+  {
+    "id": "kapha",
+    "termino": "Kapha (Estabilidad y humedad)",
+    "letra": "K",
+    "categoria": "Cualidades",
+    "definicion": "Cualidad asociada a la tierra y el agua: sostén, calma y lubricación. En exceso momentáneo puede sentirse como pesadez, letargo o digestión lenta; se equilibra con ligereza, movimiento y especias tibias."
+  },
+  {
+    "id": "ojas",
+    "termino": "Ojas",
+    "letra": "O",
+    "categoria": "Vitalidad",
+    "definicion": "Expresión sutil de vitalidad, serenidad e inmunidad profunda que surge cuando la digestión, el descanso y el ritmo nervioso se sostienen con constancia amable."
+  },
+  {
+    "id": "pitta",
+    "termino": "Pitta (Calor y transformación)",
+    "letra": "P",
+    "categoria": "Cualidades",
+    "definicion": "Cualidad vinculada al fuego y al agua: enfoque, metabolismo y temperatura. En exceso momentáneo se expresa como acidez, irritabilidad o exceso de calor; se suaviza con frescura, pausas y sabores dulces o amargos."
+  },
+  {
+    "id": "pranayama",
+    "termino": "Pranayama",
+    "letra": "P",
+    "categoria": "Respiración",
+    "definicion": "Regulación consciente y amable de la respiración. Ritmos lentos y exhalaciones prolongadas envían una señal directa de calma al sistema nervioso autónomo."
+  },
+  {
+    "id": "rasa",
+    "termino": "Rasa (Seis sabores)",
+    "letra": "R",
+    "categoria": "Nutrición",
+    "definicion": "Dulce, ácido, salado, picante, amargo y astringente. Integrar variedad de sabores naturales de temporada en el plato promueve saciedad real sin obsesión por contar calorías."
+  },
+  {
+    "id": "ritmo_circadiano",
+    "termino": "Ritmo circadiano",
+    "letra": "R",
+    "categoria": "Ritmos",
+    "definicion": "Reloj biológico interno sincronizado principalmente por la luz natural y los horarios de comida. Alinear la comida principal con las horas de mayor luz y cenar ligero favorece el sueño reparador."
+  },
+  {
+    "id": "ritucharya",
+    "termino": "Ritucharya",
+    "letra": "R",
+    "categoria": "Estaciones",
+    "definicion": "Adaptación gradual de la alimentación y hábitos al cambio de estación: preparaciones más tibias y untuosas en épocas frías, y platos más frescos e hidratantes en temporadas cálidas."
+  },
+  {
+    "id": "sattva",
+    "termino": "Sattva",
+    "letra": "S",
+    "categoria": "Cualidades",
+    "definicion": "Cualidad de claridad, equilibrio y presencia tranquila. En alimentación refiere a comidas frescas, sencillas y preparadas sin prisa."
+  },
+  {
+    "id": "vata",
+    "termino": "Vata (Movimiento y ligereza)",
+    "letra": "V",
+    "categoria": "Cualidades",
+    "definicion": "Cualidad vinculada al aire y al espacio: creatividad, agilidad y sistema nervioso. En exceso momentáneo se nota como sequedad, dispersión mental o sueño liviano; se acoge con calidez, horarios amables y alimentos tibios."
+  },
+  {
+    "id": "virya",
+    "termino": "Virya",
+    "letra": "V",
+    "categoria": "Boticario",
+    "definicion": "Potencia térmica de una planta o alimento —cálida o refrescante— que orienta cómo equilibrar la temperatura y sensaciones del cuerpo según el clima y el día."
+  }
+]

@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Ukux Ulew</string>
+    <string name="app_brand_wordmark">UKUX ULEW</string>
+    <string name="app_subtitle_heart_of_earth">Corazón de la Tierra</string>
+    <string name="cd_open_search">Abrir búsqueda global sin conexión</string>
+    <string name="cd_open_menu">Abrir menú de ajustes y criterio editorial</string>
+    <string name="cd_navigate_back">Volver a la pantalla anterior</string>
+    <string name="cd_quick_agni_log">Registrar observación rápida en bitácora de Agni</string>
+    <string name="cd_favorite_toggle">Guardar o quitar del boticario personal</string>
+    <string name="cd_editorial_illustration">Ilustración botánica editorial</string>
+
+    <string name="section_today_rhythm">TU RITMO DE HOY</string>
+    <string name="section_where_to_begin">CUADERNO DE PRÁCTICAS</string>
+    <string name="section_editorial_criteria">CRITERIO EDITORIAL</string>
+    <string name="section_data_sovereignty">SOBERANÍA DE DATOS</string>
+    <string name="section_appearance">MODO VISUAL</string>
+    <string name="section_rhythm_defaults">PREFERENCIAS DE RITMO</string>
+
+    <string name="theme_editorial">Editorial</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Oscuro</string>
+
+    <string name="editorial_disclaimer_title">Guía educativa y preventiva</string>
+    <string name="editorial_disclaimer_body">Ukux Ulew es un cuaderno informativo de salud integral, nutrición consciente y saberes tradicionales. Su contenido tiene un propósito estrictamente educativo y de autoobservación; no constituye diagnóstico ni tratamiento, y no sustituye la consulta, orientación ni atención médica profesional. Ante síntomas persistentes, embarazo, lactancia o toma de medicación, consulta siempre con tu profesional de la salud.</string>
+    <string name="privacy_promise_body">Privacidad radical y local-first: esta aplicación funciona completamente sin conexión. No requiere cuentas, contraseñas ni servidores externos. Cada nota, registro o preferencia permanece exclusivamente en tu dispositivo.</string>
+
+    <string name="action_export_json">Exportar respaldo en JSON</string>
+    <string name="action_delete_all_data">Borrar todos los datos locales</string>
+    <string name="dialog_delete_title">¿Borrar todos los datos locales?</string>
+    <string name="dialog_delete_body">Se eliminarán permanentemente tu bitácora de Agni, historial de ritmos, hidratación, favoritos y preferencias en este dispositivo. Esta acción no se puede deshacer.</string>
+    <string name="action_confirm_delete">Sí, borrar todo</string>
+    <string name="action_cancel">Cancelar</string>
+</resources>

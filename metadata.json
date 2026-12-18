@@ -1,0 +1,6 @@
+{
+  "name": "Ukux Ulew",
+  "description": "Prontuario de bolsillo offline de salud integral, nutrición consciente y saberes ancestrales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
